@@ -275,7 +275,7 @@ How to build:
 2. Type the text  
 3. Link number to KPI cell  
 4. Format with bold fonts  
-<img width="737" height="227" alt="image" src="https://github.com/user-attachments/assets/af3b7a08-fde2-4179-9699-39c8e0474368" />
+<img width="1361" height="132" alt="Screenshot 2025-11-26 072257" src="https://github.com/user-attachments/assets/b2ec44b6-b339-4252-a109-83f92dcd7514" />
 
 ---
 
